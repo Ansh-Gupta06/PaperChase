@@ -259,8 +259,8 @@ All endpoints enforce authenticated Supabase user sessions (`supabase.auth.getUs
 ### 2. Install Dependencies & Configure Environment
 
 ```bash
-git clone https://github.com/aayushverma246-ai/PaperWait.git
-cd PaperWait
+git clone https://github.com/Ansh-Gupta06/PaperChase.git
+cd PaperChase
 npm install
 cp .env.local.example .env.local
 ```
